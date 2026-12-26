@@ -66,7 +66,7 @@ Application configuration MUST use `@ConfigMapping` with its own prefix, never `
 Check: review.
 
 Secrets never go in `application.properties`, under SEC-020.
-The settings of a capability of the {abbr-fpsot} follow CAP-407 of the capability specification instead.
+The settings of a capability of the {abbr-fpsot-first} follow CAP-407 of the capability specification instead.
 They sit under `fpsot.<id>.`, since a capability is not a general-purpose extension.
 
 [[COD-204]]
@@ -79,7 +79,7 @@ The link:https://quarkus.io/guides/cdi-reference[Quarkus CDI reference] explains
 Reflection costs time at startup and needs extra setup in a native image.
 
 [[COD-205]]
-*COD-205.* The domain and port packages of a library of the {abbr-fpsot-first} MUST NOT import `+jakarta.*+` or `+io.quarkus.*+`.
+*COD-205.* The domain and port packages of a library of the {abbr-fpsot} MUST NOT import `+jakarta.*+` or `+io.quarkus.*+`.
 This extends the package rule of COD-114 to the framework.
 Check: an ArchUnit test, under COD-104.
 
