@@ -28,6 +28,6 @@ The guides below describe the mechanisms that the contract rests on.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Change
-|0.1.2 |Unreleased |The pattern moved to the capability specification, CAP-200 to CAP-208; this page points at it.
+|0.1.2 |2026-12-26 |The pattern moved to the capability specification, CAP-200 to CAP-208; this page points at it.
 |0.1.0 |2026-11-18 |First version.
 |===

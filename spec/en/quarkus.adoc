@@ -178,6 +178,6 @@ The form of each log record follows OBS-020 and OBS-080.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Change
-|0.1.2 |Unreleased |COD-203 points at CAP-407 for the settings of a capability.
+|0.1.2 |2026-12-26 |COD-203 points at CAP-407 for the settings of a capability.
 |0.1.0 |2026-11-18 |First version.
 |===

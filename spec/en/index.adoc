@@ -129,6 +129,6 @@ The French version uses the French keywords of WRT-011.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Change
-|0.1.2 |Unreleased |The capability specification exists; the layering text and the overridable-rules pointer say so.
+|0.1.2 |2026-12-26 |The capability specification exists; the layering text and the overridable-rules pointer say so.
 |0.1.0 |2026-11-18 |First version.
 |===

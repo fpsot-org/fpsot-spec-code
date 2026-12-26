@@ -139,6 +139,6 @@ La version française emploie les mots clés français de l’exigence WRT-011.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Changement
-|0.1.2 |Non publiée |La spécification sur les capacités existe; le texte sur les couches et le renvoi de la page sur les règles substituables le disent.
+|0.1.2 |2026-12-26 |La spécification sur les capacités existe; le texte sur les couches et le renvoi de la page sur les règles substituables le disent.
 |0.1.0 |2026-11-18 |Première version.
 |===

@@ -28,6 +28,6 @@ Les guides ci-dessous décrivent les mécanismes sur lesquels le contrat repose.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Modification
-|0.1.2 |Non publiée |Le patron est passé à la spécification sur les capacités, CAP-200 à CAP-208; cette page y renvoie.
+|0.1.2 |2026-12-26 |Le patron est passé à la spécification sur les capacités, CAP-200 à CAP-208; cette page y renvoie.
 |0.1.0 |2026-11-18 |Première version.
 |===
