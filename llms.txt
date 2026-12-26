@@ -20,7 +20,7 @@
 - [Configuration files](spec/en/config.adoc): COD-850 to COD-852.
 - [Python](spec/en/python.adoc): COD-900 to COD-904.
 - [Style editions](spec/en/style-editions.adoc): informative.
-- [Overridable rules](spec/en/overridable-rules.adoc): informative, moves to the future capability specification.
+- [Overridable rules](spec/en/overridable-rules.adoc): informative, points at the capability specification, CAP-200 to CAP-208.
 - [Awaiting confirmation](spec/en/to-be-confirmed.adoc): informative, guidance that waits for the project lead.
 
 ## Examples
