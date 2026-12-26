@@ -79,7 +79,7 @@ Three informative pages follow the rules.
 
 * xref:style-editions.adoc[Style editions] lists the tool versions of each edition and explains how to move to a new one.
 * xref:overridable-rules.adoc[Overridable rules] describes a Quarkus pattern for business rules that an adopter can replace.
-It moves to the future capability specification once that specification exists.
+Since version 0.1.2 it points at the capability specification, CAP-200 to CAP-208, which owns the contract.
 * xref:to-be-confirmed.adoc[Awaiting confirmation] lists guidance that waits for the project lead to decide.
 
 == Layering and related specifications
@@ -98,7 +98,7 @@ It sets them under TST-014, TST-020 and TST-065.
 * The accessibility and style specifications own the rules of pages and themes, under ACC-001 and STY-001.
 * The decisions specification owns the Java binding of a decision, under DEC-021.
 
-A future capability specification will own how an adopter replaces a part, and which part wins.
+The capability specification owns how an adopter replaces a part, and which part wins, under CAP-200 to CAP-208.
 A future legal specification will own the allowed licenses and copyright notices.
 
 == Conformance
@@ -129,5 +129,6 @@ The French version uses the French keywords of WRT-011.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Change
+|0.1.2 |Unreleased |The capability specification exists; the layering text and the overridable-rules pointer say so.
 |0.1.0 |2026-11-18 |First version.
 |===

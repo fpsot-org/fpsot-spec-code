@@ -86,7 +86,7 @@ Trois pages informatives suivent les règles.
 
 * La page xref:style-editions.adoc[Éditions de style] énumère les versions des outils de chaque édition et explique comment passer à la suivante.
 * La page xref:overridable-rules.adoc[Règles substituables] décrit un modèle Quarkus pour les règles d’affaires qu’un adoptant peut remplacer.
-Elle passera à la future spécification sur les capacités dès que celle-ci existera.
+Depuis la version 0.1.2, elle renvoie à la spécification sur les capacités, CAP-200 à CAP-208, qui encadre ce contrat.
 * La page xref:to-be-confirmed.adoc[En attente de confirmation] énumère des conseils qui attendent la décision du responsable du projet.
 
 == Niveaux et spécifications connexes
@@ -107,7 +107,8 @@ Elle les fixe selon NAM-001 à NAM-023.
 * Les spécifications sur l’accessibilité et sur le style régissent les pages et les thèmes, selon ACC-001 et STY-001.
 * La spécification sur les décisions régit la liaison Java d’une décision, selon DEC-021.
 
-Une future spécification sur les capacités régira la façon dont un adoptant remplace une pièce, et la pièce qui l’emporte.
+La spécification sur les capacités régit le remplacement d’une pièce par un adoptant, selon CAP-200 à CAP-208.
+Elle dit aussi quelle pièce l’emporte.
 Une future spécification juridique régira les licences permises et les avis de droit d’auteur.
 
 == Conformité
@@ -138,5 +139,6 @@ La version française emploie les mots clés français de l’exigence WRT-011.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Changement
+|0.1.2 |Non publiée |La spécification sur les capacités existe; le texte sur les couches et le renvoi de la page sur les règles substituables le disent.
 |0.1.0 |2026-11-18 |Première version.
 |===

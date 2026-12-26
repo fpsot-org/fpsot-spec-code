@@ -66,6 +66,8 @@ Application configuration MUST use `@ConfigMapping` with its own prefix, never `
 Check: review.
 
 Secrets never go in `application.properties`, under SEC-020.
+The settings of a capability of the {abbr-fpsot} follow CAP-407 of the capability specification instead.
+They sit under `fpsot.<id>.`, since a capability is not a general-purpose extension.
 
 [[COD-204]]
 *COD-204.* Beans MUST receive their dependencies through their constructor.
@@ -176,5 +178,6 @@ The form of each log record follows OBS-020 and OBS-080.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Change
+|0.1.2 |Unreleased |COD-203 points at CAP-407 for the settings of a capability.
 |0.1.0 |2026-11-18 |First version.
 |===

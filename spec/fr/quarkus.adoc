@@ -67,6 +67,8 @@ La configuration d’une application DOIT employer `@ConfigMapping` avec son pro
 Vérification : revue.
 
 Les secrets ne vont jamais dans `application.properties`, selon SEC-020.
+Les paramètres d’une capacité de la {abbr-fpsot} suivent plutôt CAP-407 de la spécification sur les capacités.
+Ils se trouvent sous `fpsot.<id>.`, car une capacité n’est pas une extension d’usage général.
 
 [[COD-204]]
 *COD-204.* Les beans DOIVENT recevoir leurs dépendances par leur constructeur.
@@ -180,5 +182,6 @@ La forme de chaque enregistrement de journal suit OBS-020 et OBS-080.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Changement
+|0.1.2 |Non publiée |COD-203 renvoie à CAP-407 pour les paramètres d’une capacité.
 |0.1.0 |2026-11-18 |Première version.
 |===
