@@ -125,11 +125,15 @@ This is how a Maven build meets SEC-030 without a lock file.
 The file `examples/maven-enforcer.xml` shows the rules.
 The link:https://maven.apache.org/enforcer/enforcer-rules/index.html[list of built-in rules] describes each one.
 
+[NOTE]
+====
+This note is informative.
 A capability runs the rules of CAP-303 in addition to these.
 The registry reference assembly found that `requireUpperBoundDeps` needs exclusions there.
 They cover artifacts whose version the Quarkus BOM pins below a transitive request, such as `org.jspecify:jspecify`.
 A Quarkus project does not override those versions, under CAP-300.
 The Quarkus BOM 3.40.2.1, for example, manages JSpecify 1.0.0.
+====
 
 [[COD-109]]
 *COD-109.* The build MUST set `project.build.outputTimestamp`.

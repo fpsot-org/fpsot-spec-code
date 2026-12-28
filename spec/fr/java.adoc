@@ -129,11 +129,15 @@ C’est ainsi qu’une construction Maven respecte SEC-030 sans fichier de verro
 Le fichier `examples/maven-enforcer.xml` montre ces règles.
 La link:https://maven.apache.org/enforcer/enforcer-rules/index.html[liste des règles intégrées] décrit chacune d’elles.
 
+[NOTE]
+====
+Cette note est informative.
 Une capacité exécute les règles de CAP-303 en plus de celles-ci.
 L’assemblage de référence du registre a constaté que `requireUpperBoundDeps` y exige des exclusions.
 Elles visent les artefacts dont la nomenclature de Quarkus fixe une version inférieure à une demande transitive, comme `org.jspecify:jspecify`.
 Un projet Quarkus ne remplace pas ces versions, selon CAP-300.
 La nomenclature de Quarkus 3.40.2.1, par exemple, gère JSpecify 1.0.0.
+====
 
 [[COD-109]]
 *COD-109.* La construction DOIT fixer `project.build.outputTimestamp`.

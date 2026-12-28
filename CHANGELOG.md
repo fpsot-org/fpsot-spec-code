@@ -10,10 +10,14 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 - The JSpecify row of the Java tools allows, in a Quarkus project, the version that the Quarkus BOM manages (1.0.0 in 3.40.2.1).
 - A note under COD-108 says that a capability runs the Enforcer rules of CAP-303 in addition. `requireUpperBoundDeps` then needs exclusions for artifacts that the Quarkus BOM pins.
-- COD-200 says that the job on the latest Quarkus release does not block a merge, as CAP-305 says for a capability.
+- A note under COD-200 says that the job on the latest Quarkus release does not block a merge, as CAP-305 says for a capability.
 - A note under COD-702 says that a test build can migrate at start, as the registry reference assembly does.
 - A note under COD-753 describes a Jib build of a Quarkus image, with Podman as its daemon. Accepting it under COD-750, COD-751 and COD-753 is to confirm in the next minor.
 - No rule changes.
+
+### To confirm in the next minor
+
+- The JSpecify version for Quarkus projects follows the Quarkus BOM. The edit of the JSpecify row relaxes the pin of 1.0.1 for those projects.
 
 ## [0.1.2] - 2026-12-26
 

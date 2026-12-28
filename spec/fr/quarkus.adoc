@@ -36,8 +36,13 @@ La link:https://quarkus.io/releases/[page des versions de Quarkus] donne 3.40 co
 Son soutien dure jusqu’au 2027-09-30.
 Chaque version à long terme reçoit 12 mois de correctifs.
 Un projet passe à la suivante pendant cette période.
+
+[NOTE]
+====
+Cette note est informative.
 La tâche sur la plus récente version de Quarkus ne bloque pas une fusion.
-Pour une capacité, CAP-305 rend cette tâche obligatoire et l’empêche de bloquer une fusion.
+La tâche de compatibilité d’une capacité ne bloque pas non plus une fusion, selon CAP-305.
+====
 
 Quarkus 4.0 apporte de grands changements, comme Jakarta REST 4, Jakarta Persistence 4.0 et Jackson 3.
 L’équipe Quarkus prévoit sa version finale pour la fin de novembre 2026.
@@ -184,7 +189,7 @@ La forme de chaque enregistrement de journal suit OBS-020 et OBS-080.
 [cols="1,1,4",options="header"]
 |===
 |Version |Date |Changement
-|0.1.3 |Non publiée |COD-200 précise que la tâche sur la plus récente version de Quarkus ne bloque pas une fusion, comme dans CAP-305.
 |0.1.2 |2026-12-26 |COD-203 renvoie à CAP-407 pour les paramètres d’une capacité.
 |0.1.0 |2026-11-18 |Première version.
+|0.1.3 |Non publiée |Une note sous COD-200 précise que la tâche sur la plus récente version de Quarkus ne bloque pas une fusion, comme dans CAP-305.
 |===
