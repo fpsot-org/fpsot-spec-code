@@ -52,6 +52,16 @@ Vérification : la tâche de l’{abbr-ci} construit sans droits root, et la rev
 
 La link:https://docs.podman.io/en/latest/markdown/podman-build.1.html[page de référence de podman build] décrit comment monter un secret.
 
+[NOTE]
+====
+Cette note est informative.
+Un projet Quarkus peut aussi construire son image avec Jib, au moyen de l’extension `quarkus-container-image-jib`.
+Jib construit sans droits root et sans `Containerfile`, et Podman peut lui servir de démon.
+L’assemblage de référence du registre a ainsi construit son image native, avec les étiquettes de COD-752.
+Son image de base porte un condensé épinglé.
+À confirmer dans la prochaine version mineure : COD-750, COD-751 et COD-753 acceptent une construction par Jib.
+====
+
 [[COD-754]]
 *COD-754.* Une construction DEVRAIT régler `--source-date-epoch` à l’heure du dernier {term-commit}.
 Elle DEVRAIT employer `--rewrite-timestamp`.
@@ -80,4 +90,5 @@ C’est pourquoi cette règle reste une recommandation.
 |===
 |Version |Date |Changement
 |0.1.0 |2026-11-18 |Première version.
+|0.1.3 |Non publiée |Une note sous COD-753 décrit une construction par Jib d’une image Quarkus.
 |===

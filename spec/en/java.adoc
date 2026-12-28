@@ -22,7 +22,7 @@ Code that runs on Quarkus also follows the xref:quarkus.adoc[Quarkus] page.
 |impsort-maven-plugin |1.13.0 |Sorts imports.
 |Error Prone |2.52.0 |Finds bug patterns at compile time.
 |NullAway |0.14.4 |Checks nullness.
-|JSpecify |1.0.1 |Nullness annotations.
+|JSpecify |1.0.1, or in a Quarkus project the version that the Quarkus BOM manages |Nullness annotations.
 |SpotBugs Maven plugin with Find Security Bugs |4.10.5.0 and 1.14.0 |Finds bugs and security weaknesses in bytecode.
 |ArchUnit |1.5.1 |Tests architecture rules.
 |JUnit Jupiter |6.1.3 |Runs the tests.
@@ -125,6 +125,12 @@ This is how a Maven build meets SEC-030 without a lock file.
 The file `examples/maven-enforcer.xml` shows the rules.
 The link:https://maven.apache.org/enforcer/enforcer-rules/index.html[list of built-in rules] describes each one.
 
+A capability runs the rules of CAP-303 in addition to these.
+The registry reference assembly found that `requireUpperBoundDeps` needs exclusions there.
+They cover artifacts whose version the Quarkus BOM pins below a transitive request, such as `org.jspecify:jspecify`.
+A Quarkus project does not override those versions, under CAP-300.
+The Quarkus BOM 3.40.2.1, for example, manages JSpecify 1.0.0.
+
 [[COD-109]]
 *COD-109.* The build MUST set `project.build.outputTimestamp`.
 The release workflow MUST rebuild each release and compare it with the published files, with the goal `artifact:compare`.
@@ -217,4 +223,5 @@ The xref:overridable-rules.adoc[Overridable rules] page shows how a Quarkus exte
 |===
 |Version |Date |Change
 |0.1.0 |2026-11-18 |First version.
+|0.1.3 |Unreleased |The JSpecify row allows the version that the Quarkus BOM manages. A note under COD-108 adds the rules of CAP-303.
 |===

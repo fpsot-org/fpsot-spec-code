@@ -48,6 +48,8 @@ Check: Flyway validates applied migrations at start, and review of the profiles.
 
 The link:https://quarkus.io/guides/flyway[Quarkus guide on Flyway] leaves `clean-disabled` false by default.
 It also explains why each replica should not migrate, and the Kubernetes manifests that Quarkus generates include such a job.
+A test build is not production, so it can set `quarkus.flyway.migrate-at-start=true`.
+The registry reference assembly, for example, migrates at start in its test build only.
 
 [[COD-703]]
 *COD-703.* A migration MUST work with the previous release of the application, so that both versions run during a rollout.
@@ -99,4 +101,5 @@ Check: review.
 |Version |Date |Change
 |0.1.0 |2026-11-18 |First version.
 |0.1.1 |2026-11-22 |COD-706 cites the new {abbr-sql} row of NAM-010 for the case of table and column names.
+|0.1.3 |Unreleased |A note under COD-702 says that a test build can migrate at start.
 |===
