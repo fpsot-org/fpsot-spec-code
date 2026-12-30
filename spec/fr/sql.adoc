@@ -50,6 +50,8 @@ Vérification : Flyway valide au démarrage les migrations déjà appliquées, e
 Le link:https://quarkus.io/guides/flyway[guide de Quarkus sur Flyway] laisse `clean-disabled` à false par défaut.
 Il explique aussi pourquoi chaque réplique ne devrait pas faire la migration.
 Les manifestes Kubernetes que produit Quarkus comprennent une telle tâche.
+Une construction de test n’est pas la production, donc elle peut régler `quarkus.flyway.migrate-at-start=true`.
+L’assemblage de référence du registre, par exemple, fait la migration au démarrage dans sa construction de test seulement.
 
 [[COD-703]]
 *COD-703.* Une migration DOIT fonctionner avec la version précédente de l’application, pour que les deux versions tournent pendant un déploiement.
@@ -104,4 +106,5 @@ Vérification : revue.
 |Version |Date |Changement
 |0.1.0 |2026-11-18 |Première version.
 |0.1.1 |2026-11-22 |COD-706 cite la nouvelle ligne {abbr-sql} de NAM-010 pour la casse des noms de tables et de colonnes.
+|0.1.3 |2026-12-30 |Une note sous COD-702 précise qu’une construction de test peut faire la migration au démarrage.
 |===

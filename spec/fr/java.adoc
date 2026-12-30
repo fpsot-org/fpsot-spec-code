@@ -22,7 +22,7 @@ Le code qui s’exécute sur Quarkus suit aussi la page xref:quarkus.adoc[Quarku
 |impsort-maven-plugin |1.13.0 |Trie les importations.
 |Error Prone |2.52.0 |Repère des motifs de bogues à la compilation.
 |NullAway |0.14.4 |Vérifie la nullabilité.
-|JSpecify |1.0.1 |Annotations de nullabilité.
+|JSpecify |1.0.1 ou, dans un projet Quarkus, la version que gère la nomenclature de Quarkus |Annotations de nullabilité.
 |Plugiciel Maven de SpotBugs, avec Find Security Bugs |4.10.5.0 et 1.14.0 |Repère les bogues et les faiblesses de sécurité dans le code octet.
 |ArchUnit |1.5.1 |Teste les règles d’architecture.
 |JUnit Jupiter |6.1.3 |Exécute les tests.
@@ -129,6 +129,16 @@ C’est ainsi qu’une construction Maven respecte SEC-030 sans fichier de verro
 Le fichier `examples/maven-enforcer.xml` montre ces règles.
 La link:https://maven.apache.org/enforcer/enforcer-rules/index.html[liste des règles intégrées] décrit chacune d’elles.
 
+[NOTE]
+====
+Cette note est informative.
+Une capacité exécute les règles de CAP-303 en plus de celles-ci.
+L’assemblage de référence du registre a constaté que `requireUpperBoundDeps` y exige des exclusions.
+Elles visent les artefacts dont la nomenclature de Quarkus fixe une version inférieure à une demande transitive, comme `org.jspecify:jspecify`.
+Un projet Quarkus ne remplace pas ces versions, selon CAP-300.
+La nomenclature de Quarkus 3.40.2.1, par exemple, gère JSpecify 1.0.0.
+====
+
 [[COD-109]]
 *COD-109.* La construction DOIT fixer `project.build.outputTimestamp`.
 Le flux de travail de publication DOIT reconstruire chaque version et la comparer aux fichiers publiés, avec l’objectif `artifact:compare`.
@@ -223,4 +233,5 @@ La page xref:overridable-rules.adoc[Règles substituables] montre comment une ex
 |===
 |Version |Date |Changement
 |0.1.0 |2026-11-18 |Première version.
+|0.1.3 |2026-12-30 |La ligne JSpecify admet la version que gère la nomenclature de Quarkus. Une note sous COD-108 ajoute les règles de CAP-303.
 |===
