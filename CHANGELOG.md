@@ -6,6 +6,8 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-30
+
 ### Fixed
 
 - The JSpecify row of the Java tools allows, in a Quarkus project, the version that the Quarkus BOM manages (1.0.0 in 3.40.2.1).
@@ -51,7 +53,8 @@ and versions follow [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.h
 - The Québec row on control SA-15 of the security référentiel waits for an archived copy of its source.
 - Twelve recorded resolutions on Java and Go wait for the project lead to confirm them.
 
-[Unreleased]: https://github.com/fpsot-org/fpsot-spec-code/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/fpsot-org/fpsot-spec-code/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/fpsot-org/fpsot-spec-code/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/fpsot-org/fpsot-spec-code/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/fpsot-org/fpsot-spec-code/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/fpsot-org/fpsot-spec-code/releases/tag/v0.1.0

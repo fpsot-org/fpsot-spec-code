@@ -101,5 +101,5 @@ Check: review.
 |Version |Date |Change
 |0.1.0 |2026-11-18 |First version.
 |0.1.1 |2026-11-22 |COD-706 cites the new {abbr-sql} row of NAM-010 for the case of table and column names.
-|0.1.3 |Unreleased |A note under COD-702 says that a test build can migrate at start.
+|0.1.3 |2026-12-30 |A note under COD-702 says that a test build can migrate at start.
 |===
